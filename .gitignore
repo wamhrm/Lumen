@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+
+# Swift
+.build/
+.swiftpm/
+
+# IDE
+.vscode/
+.cursor/
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# Build artifacts
+*.xcresult
+*.xcarchive/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+*.profraw
+
+# Database
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Secrets
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+
+# Logs
+*.log
+
+# Instructions
+CLAUDE.md
+AGENTS.md
+TODO.md
+Instructions/
+Research/
